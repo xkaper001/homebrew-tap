@@ -1,6 +1,6 @@
 cask "wopener" do
-  version "1.1.1"
-  sha256 "10dbd3c6adce1696427b9f6e43e5b00ead114ff48522570ecb2ac1d72d8741ba"
+  version "1.2.0"
+  sha256 "c43d5e0251e3b3795c14db9e541e1624778f7ec5d6cba6e2ddc791f74eb23239"
 
   url "https://github.com/xkaper001/wopener/releases/download/v#{version}/Wopener-#{version}.dmg"
   name "Wopener"
